@@ -1,0 +1,22 @@
+{
+  "name": "mcp-polygon-market-loader",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server to load Polygon aggregates into local MySQL quinfinite_data.market_data.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "node --enable-source-maps --loader ts-node/esm src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.2.0",
+    "mysql2": "^3.11.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.3"
+  }
+}
